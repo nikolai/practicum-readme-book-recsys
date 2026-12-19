@@ -1,0 +1,78 @@
+requirements.txt
+
+# чекпоинты и артефакты моделей
+models/*
+!models/.gitkeep
+
+# датасеты
+datasets/*
+!datasets/.gitkeep
+
+# ─── Python ─────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Виртуальные окружения
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+pythonenv*
+
+# Логи / эксперименты
+runs/
+logs/
+wandb/
+mlruns/
+
+# ─── Jupyter / IDE ──────────────────────────────────────
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ─── Тесты и покрытие ───────────────────────────────────
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+*.cover
+.hypothesis/
+.cache/
+
+# ─── Утилиты ────────────────────────────────────────────
+*.log
+*.tmp
+*.bak
+*.orig
+core
+core.*
